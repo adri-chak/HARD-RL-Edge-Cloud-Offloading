@@ -1,0 +1,26 @@
+# Python junk files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environment folders
+venv/
+env/
+.env/
+.virtual_documents/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.bak
